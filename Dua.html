@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Wife</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --gold: #d4af37;
+            --gold-light: #eadd9a;
+            --text-dark: #4a443c;
+            --bg-pink: #fff0f3;
+            --heart-pink: #ff8da1;
+            --heart-border: #ff4d6d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* Soft, romantic gradient background */
+            background: linear-gradient(135deg, #fff0f3 0%, #fdfbfb 50%, #ffe3e8 100%);
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Container for the letter */
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            max-width: 450px;
+            width: 100%;
+            border-radius: 20px;
+            padding: 3rem 2rem;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(255, 182, 193, 0.2);
+            text-align: center;
+            z-index: 10;
+        }
+
+        /* Gold Corner Accents */
+        .corner {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            border-color: var(--gold-light);
+            border-style: solid;
+        }
+        .corner-tl {
+            top: 20px; left: 20px;
+            border-width: 2px 0 0 2px;
+            border-top-left-radius: 12px;
+        }
+        .corner-tr {
+            top: 20px; right: 20px;
+            border-width: 2px 2px 0 0;
+            border-top-right-radius: 12px;
+        }
+        .corner-bl {
+            bottom: 20px; left: 20px;
+            border-width: 0 0 2px 2px;
+            border-bottom-left-radius: 12px;
+        }
+        .corner-br {
+            bottom: 20px; right: 20px;
+            border-width: 0 2px 2px 0;
+            border-bottom-right-radius: 12px;
+        }
+
+        /* Heart Icon */
+        .heart-icon {
+            margin-bottom: 1.5rem;
+        }
+        .heart-icon svg {
+            width: 40px;
+            height: 40px;
+            fill: #ffd1dc;
+            stroke: var(--heart-border);
+            stroke-width: 2;
+        }
+
+        /* Typography */
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            color: var(--gold);
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 0.5rem;
+            font-weight: normal;
+        }
+
+        .divider {
+            width: 50px;
+            height: 1px;
+            background-color: var(--gold-light);
+            margin: 1rem auto 2rem auto;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .greeting {
+            margin-bottom: 1rem;
+        }
+
+        .signoff-container {
+            margin-top: 3rem;
+        }
+
+        .signoff-text {
+            font-family: 'Great Vibes', cursive;
+            color: var(--gold);
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .name {
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .sparkles {
+            color: var(--gold-light);
+            font-size: 1.2rem;
+            margin-top: 2rem;
+            letter-spacing: 5px;
+        }
+
+        /* Footer Text */
+        .footer-text {
+            margin-top: 1.5rem;
+            font-family: sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            color: #b0a8a8;
+            text-transform: uppercase;
+            z-index: 10;
+        }
+
+        /* Falling Petals Animation */
+        .petal {
+            position: absolute;
+            background-color: #ffd1dc;
+            border-radius: 15px 0 15px 0;
+            opacity: 0.6;
+            pointer-events: none;
+            z-index: 1;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) rotate(0deg) scale(0.5);
+                opacity: 0;
+            }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% {
+                transform: translateY(110vh) rotate(360deg) scale(1);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="petals-container"></div>
+
+    <div class="card">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        
+        <div class="heart-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+        </div>
+
+        <h1>For My<br>Beautiful Wife</h1>
+        <div class="divider"></div>
+
+        <p class="greeting">My Dearest,</p>
+        
+        <p>Every day I spend with you is a gift I never expected but always dreamed of. You are the light in my quiet moments and the melody in my busy days. Your grace, your strength, and your beautiful heart inspire me to be a better man.</p>
+        
+        <p>Thank you for being my partner, my best friend, and the love of my life. I cherish every laugh we share and even the quiet moments where we just exist together.</p>
+        
+        <p>I love you more than words can ever express, more than the stars in the sky, and more with every heartbeat.</p>
+
+        <div class="signoff-container">
+            <div class="signoff-text">Always Yours,</div>
+            <div class="name">Apka Umair ji</div>
+        </div>
+
+        <div class="sparkles">✧ ✧ ✧</div>
+
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+    </div>
+
+    <div class="footer-text">Made with Love</div>
+
+    <script>
+        function createPetal() {
+            const petal = document.createElement('div');
+            petal.classList.add('petal');
+            
+            // Randomize size, starting position, and animation duration
+            const size = Math.random() * 15 + 10; // Between 10px and 25px
+            const leftPosition = Math.random() * 100; // 0% to 100% of screen width
+            const animationDuration = Math.random() * 5 + 5; // 5s to 10s
+            
+            petal.style.width = `${size}px`;
+            petal.style.height = `${size}px`;
+            petal.style.left = `${leftPosition}vw`;
+            petal.style.animationDuration = `${animationDuration}s`;
+            
+            document.body.appendChild(petal);
+            
+            // Remove petal after animation to keep performance smooth
+            setTimeout(() => {
+                petal.remove();
+            }, animationDuration * 1000);
+        }
+
+        // Create a new petal every 400 milliseconds
+        setInterval(createPetal, 400);
+    </script>
+</body>
+</html>
